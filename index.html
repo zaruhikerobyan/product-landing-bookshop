@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>The Book Nook</title>
+
+    <style>
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+        font-family: Arial, sans-serif;
+      }
+
+      body {
+        line-height: 1.6;
+      }
+
+      header {
+        background: #2c2c54;
+        color: white;
+        text-align: center;
+        padding: 4rem 1rem;
+      }
+
+      header h1 {
+        font-size: 2.5rem;
+      }
+
+      header h2 {
+        margin-top: 1rem;
+      }
+
+      .cta {
+        margin-top: 1.5rem;
+        padding: 0.75rem 1.5rem;
+        font-size: 1rem;
+        border: none;
+        background: #ffb142;
+        cursor: pointer;
+      }
+
+      section {
+        padding: 3rem 1rem;
+        max-width: 1000px;
+        margin: auto;
+      }
+
+      section h2 {
+        text-align: center;
+        margin-bottom: 2rem;
+      }
+
+      .cards {
+        display: flex;
+        gap: 1rem;
+        flex-wrap: wrap;
+      }
+
+      .card {
+        flex: 1;
+        min-width: 250px;
+        border: 1px solid #ddd;
+        padding: 1.5rem;
+        text-align: center;
+      }
+
+      .benefits ul {
+        list-style: none;
+        max-width: 500px;
+        margin: auto;
+      }
+
+      .benefits li {
+        margin: 1rem 0;
+        font-size: 1.1rem;
+      }
+
+      .testimonial {
+        background: #f4f4f4;
+        padding: 1.5rem;
+        margin: 1rem 0;
+      }
+
+      .pricing {
+        display: flex;
+        gap: 1rem;
+        flex-wrap: wrap;
+      }
+
+      .price-card {
+        flex: 1;
+        min-width: 250px;
+        border: 1px solid #ddd;
+        padding: 2rem;
+        text-align: center;
+      }
+
+      .featured {
+        border: 2px solid #ffb142;
+      }
+
+      footer {
+        background: #2c2c54;
+        color: white;
+        text-align: center;
+        padding: 2rem 1rem;
+      }
+
+      footer a {
+        color: #ffb142;
+        margin: 0 0.5rem;
+        text-decoration: none;
+      }
+
+      @media (max-width: 768px) {
+        .cards,
+        .pricing {
+          flex-direction: column;
+        }
+      }
+    </style>
+  </head>
+
+  <body>
+    <!-- Hero -->
+    <header>
+      <h1>The Book Nook</h1>
+      <h2>Lord of the Rings</h2>
+      <p>One story to rule them all.</p>
+      <button class="cta" onclick="alert('Welcome to The Book Nook!')">
+        Read Now
+      </button>
+    </header>
+
+    <main>
+      <!-- Product Showcase -->
+      <section>
+        <h2>Popular Book Series</h2>
+        <div class="cards">
+          <article class="card">
+            <h3>Harry Potter</h3>
+            <p>A magical journey through Hogwarts.</p>
+          </article>
+
+          <article class="card">
+            <h3>The Chronicles of Narnia</h3>
+            <p>Fantasy adventures in a magical land.</p>
+          </article>
+
+          <article class="card">
+            <h3>The Hobbit</h3>
+            <p>An epic journey there and back again.</p>
+          </article>
+        </div>
+      </section>
+
+      <!-- Benefits -->
+      <section class="benefits">
+        <h2>Why Become a Member?</h2>
+        <ul>
+          <li>📚 Unlimited access to books</li>
+          <li>💸 Member-only discounts and sales</li>
+          <li>⭐ Early access to new releases</li>
+        </ul>
+      </section>
+
+      <!-- Testimonials -->
+      <section>
+        <h2>What Our Readers Say</h2>
+
+        <article class="testimonial">
+          <p>
+            “The Book Nook is awesome! I benefit from great sales and always
+            find the books I need.”
+          </p>
+          <strong>- Alex</strong>
+        </article>
+
+        <article class="testimonial">
+          <p>
+            “Becoming a member was the best decision. I can read all my books
+            online and save money.”
+          </p>
+          <strong>- Jamie</strong>
+        </article>
+      </section>
+
+      <!-- Pricing -->
+      <section>
+        <h2>Pricing Plans</h2>
+        <div class="pricing">
+          <article class="price-card">
+            <h3>Free</h3>
+            <p><strong>$0 / month</strong></p>
+            <p>Read free books only</p>
+          </article>
+
+          <article class="price-card featured">
+            <h3>Subscribed</h3>
+            <p><strong>$9.99 / month</strong></p>
+            <p>Access all books and read online</p>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+      <div>
+        <a href="#">Twitter</a>
+        <a href="#">Instagram</a>
+        <a href="#">Facebook</a>
+      </div>
+      <p>© 2026 The Book Nook. All rights reserved.</p>
+    </footer>
+  </body>
+</html>
