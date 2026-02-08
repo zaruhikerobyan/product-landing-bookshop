@@ -1,4 +1,4 @@
-// Active section highlight
+// Navbar active highlight
 const sections = document.querySelectorAll("section, header");
 const navLinks = document.querySelectorAll(".nav-link");
 
@@ -15,23 +15,41 @@ window.addEventListener("scroll", () => {
   });
 });
 
-// Modal
+// Modal functionality
 const modal = document.getElementById("modal");
-const getStartedBtn = document.getElementById("getStartedBtn");
+const btn = document.getElementById("getStartedBtn");
 const closeBtn = document.querySelector(".close-btn");
-const ctaForm = document.getElementById("ctaForm");
+const form = document.getElementById("ctaForm");
 
-getStartedBtn.addEventListener("click", () => (modal.style.display = "block"));
+// Open modal
+btn.addEventListener("click", () => (modal.style.display = "block"));
+
+// Close modal
 closeBtn.addEventListener("click", () => (modal.style.display = "none"));
 window.addEventListener("click", (e) => {
   if (e.target === modal) modal.style.display = "none";
 });
+window.addEventListener("keydown", (e) => {
+  if (e.key === "Escape") modal.style.display = "none";
+});
 
-ctaForm.addEventListener("submit", (e) => {
+// Form submit with validation
+form.addEventListener("submit", (e) => {
   e.preventDefault();
-  alert(
-    `Thank you, ${ctaForm.name.value}! We'll contact you at ${ctaForm.email.value}.`,
-  );
+  const name = form.name.value.trim();
+  const email = form.email.value.trim();
+  const emailPattern = /^[a-z0-9._%+-]+@[a-z0-9.-]+\.[a-z]{2,}$/i;
+
+  if (name === "" || email === "") {
+    alert("Please fill in all fields.");
+    return;
+  }
+  if (!emailPattern.test(email)) {
+    alert("Please enter a valid email.");
+    return;
+  }
+
+  alert(`Thank you, ${name}! We'll contact you at ${email}.`);
   modal.style.display = "none";
-  ctaForm.reset();
+  form.reset();
 });
