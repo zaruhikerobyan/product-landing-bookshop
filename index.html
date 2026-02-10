@@ -3,139 +3,211 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>The Book Nook</title>
+    <title>Book Nook</title>
     <link rel="stylesheet" href="style.css" />
   </head>
   <body>
-    <!-- NAVBAR -->
-    <nav class="navbar">
-      <a href="#hero" class="nav-link active">Home</a>
-      <a href="#showcase" class="nav-link">Books</a>
-      <a href="#gallery" class="nav-link">Gallery</a>
-      <a href="#benefits" class="nav-link">Benefits</a>
-      <a href="#testimonials" class="nav-link">Testimonials</a>
-      <a href="#pricing" class="nav-link">Pricing</a>
-    </nav>
-
-    <!-- HERO -->
-    <header id="hero" class="hero">
-      <div class="hero-text">
-        <h1>The Book Nook</h1>
-        <h2>Lord of the Rings</h2>
-        <p>One legendary story. Endless adventures.</p>
-        <button id="openModal" class="cta">Get Started</button>
-      </div>
-
-      <div class="hero-image">
-        <img
-          src="https://static.wikia.nocookie.net/lotr/images/1/11/The_Lord_of_the_Rings_First_Copies.jpg/revision/latest?cb=20130619012726"
-          alt="Lord of the Rings book collection"
-        />
-      </div>
+    <header class="navbar">
+      <div class="logo">Book Nook</div>
+      <nav>
+        <a href="#hero">Home</a>
+        <a href="#products">Books</a>
+        <a href="#benefits">Benefits</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#pricing">Pricing</a>
+      </nav>
     </header>
 
     <main>
-      <!-- SHOWCASE -->
-      <section id="showcase">
-        <h2>Featured Series</h2>
-        <div class="cards">
-          <div class="card">
-            <h3>The Lord of the Rings</h3>
-            <p>An epic fantasy journey.</p>
-          </div>
-          <div class="card">
-            <h3>The Hobbit</h3>
-            <p>A timeless adventure.</p>
-          </div>
-          <div class="card">
-            <h3>The Silmarillion</h3>
-            <p>The mythology of Middle-earth.</p>
-          </div>
+      <!-- HERO -->
+      <section id="hero" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+          <h1>Book Nook</h1>
+          <p>Your quiet corner for timeless stories.</p>
+          <button id="openModal" class="btn-primary">Get Started</button>
         </div>
       </section>
 
-      <!-- GALLERY -->
-      <section id="gallery">
-        <h2>Our Collection</h2>
-        <div class="gallery">
-          <img src="https://via.placeholder.com/300x400?text=Fantasy" alt="" />
-          <img src="https://via.placeholder.com/300x400?text=Classic" alt="" />
-          <img
-            src="https://via.placeholder.com/300x400?text=Adventure"
-            alt=""
-          />
-          <img
-            src="https://via.placeholder.com/300x400?text=Mythology"
-            alt=""
-          />
-          <img src="https://via.placeholder.com/300x400?text=Fiction" alt="" />
-          <img src="https://via.placeholder.com/300x400?text=Epic" alt="" />
+      <!-- FEATURED COLLECTIONS -->
+      <section id="products" class="products">
+        <h2>Featured Collections</h2>
+
+        <div class="cards">
+          <article class="card">
+            <img
+              src="https://m.media-amazon.com/images/I/71pmFj3B0yL._AC_UF1000,1000_QL80_.jpg"
+              alt="Fantasy Classics"
+            />
+            <h3>Fantasy Classics</h3>
+            <p>Epic tales filled with magic, heroes, and legendary worlds.</p>
+          </article>
+
+          <article class="card">
+            <img
+              src="https://upload.wikimedia.org/wikipedia/en/thumb/c/ca/The_Guide_to_Modern_World_Literature_%28Book_Cover%29.webp/250px-The_Guide_to_Modern_World_Literature_%28Book_Cover%29.webp.png"
+              alt="Modern Literature"
+            />
+            <h3>Modern Literature</h3>
+            <p>Contemporary voices exploring today’s ideas and emotions.</p>
+          </article>
+
+          <article class="card">
+            <img
+              src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRdJzR3cLuZSg1GkED9eBthfwxkH9Fv5mNhdg&s"
+              alt="Rare Editions"
+            />
+            <h3>Rare Editions</h3>
+            <p>
+              Carefully preserved books for true collectors and enthusiasts.
+            </p>
+          </article>
         </div>
       </section>
 
       <!-- BENEFITS -->
-      <section id="benefits">
-        <h2>Why Become a Member?</h2>
-        <ul class="benefits">
-          <li>📚 Unlimited book access</li>
-          <li>💸 Exclusive member discounts</li>
-          <li>⭐ Read anywhere, anytime</li>
-        </ul>
-      </section>
+      <section id="benefits" class="benefits">
+        <h2>Why Join Book Nook?</h2>
 
-      <!-- TESTIMONIALS -->
-      <section id="testimonials">
-        <h2>What Readers Say</h2>
-        <div class="cards">
-          <div class="card">
-            <p>“The Book Nook saves me money and has everything I need.”</p>
-            <strong>— Alex</strong>
+        <div class="benefits-grid">
+          <div class="benefit">
+            <span class="icon">📚</span>
+            <h3>Unlimited Access</h3>
+            <p>
+              Explore a growing library of carefully curated books across
+              genres.
+            </p>
           </div>
-          <div class="card">
-            <p>“Best place to read all my favorite books online.”</p>
-            <strong>— Jamie</strong>
+
+          <div class="benefit">
+            <span class="icon">💸</span>
+            <h3>Exclusive Discounts</h3>
+            <p>
+              Members enjoy special pricing and seasonal offers unavailable
+              elsewhere.
+            </p>
+          </div>
+
+          <div class="benefit">
+            <span class="icon">🌍</span>
+            <h3>Read Anywhere</h3>
+            <p>Access your books online from any device, anytime you like.</p>
           </div>
         </div>
       </section>
 
+      <!-- TESTIMONIALS -->
+      <section class="testimonials">
+        <h2>What Readers Say</h2>
+
+        <p class="testimonial">
+          “Book Nook has completely changed how I read. The collection feels
+          thoughtful and personal, and I love being able to discover books I
+          wouldn’t normally find. It’s like having a private library that’s
+          always open.”
+          <span>— Alex</span>
+        </p>
+
+        <p class="testimonial">
+          “The membership is honestly one of the best subscriptions I have. I’ve
+          saved money, read more books than ever, and the experience just feels
+          calm and refined. Highly recommended for any book lover.”
+          <span>— Jamie</span>
+        </p>
+      </section>
+
+      <!-- GALLERY -->
+      <section id="gallery" class="gallery">
+        <h2>Book Gallery</h2>
+
+        <div class="filters">
+          <button class="filter active" data-filter="all">All</button>
+          <button class="filter" data-filter="classic">Classic</button>
+          <button class="filter" data-filter="modern">Modern</button>
+          <button class="filter" data-filter="rare">Rare</button>
+        </div>
+
+        <div class="gallery-grid">
+          <img
+            src="https://media.istockphoto.com/id/1411701868/photo/magic-book-with-glitter-open-book-with-lights-glowing-in-dark-background.jpg?s=612x612&w=0&k=20&c=-vGSj8f8tj6Zbj2mDZCABgP50rcLjqWw-KwxgDA2cYc="
+            data-category="classic"
+            class="gallery-img"
+          />
+          <img
+            src="https://images.theconversation.com/files/45159/original/rptgtpxd-1396254731.jpg?ixlib=rb-4.1.0&q=45&auto=format&w=1356&h=668&fit=crop"
+            data-category="modern"
+            class="gallery-img"
+          />
+          <img
+            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQB6UC6bSNomh7eKyPpj9nKxaMqliUGE5-Pyw&s"
+            data-category="rare"
+            class="gallery-img"
+          />
+          <img
+            src="https://www.shutterstock.com/image-photo/book-open-pages-close-up-600nw-2555094429.jpg"
+            data-category="classic"
+            class="gallery-img"
+          />
+          <img
+            src="https://media.istockphoto.com/id/1411701868/photo/magic-book-with-glitter-open-book-with-lights-glowing-in-dark-background.jpg?s=612x612&w=0&k=20&c=-vGSj8f8tj6Zbj2mDZCABgP50rcLjqWw-KwxgDA2cYc="
+            data-category="modern"
+            class="gallery-img"
+          />
+          <img
+            src="https://images.theconversation.com/files/45159/original/rptgtpxd-1396254731.jpg?ixlib=rb-4.1.0&q=45&auto=format&w=1356&h=668&fit=crop"
+            data-category="rare"
+            class="gallery-img"
+          />
+        </div>
+      </section>
+
       <!-- PRICING -->
-      <section id="pricing">
-        <h2>Pricing</h2>
+      <section id="pricing" class="pricing">
+        <h2>Membership Plans</h2>
+
         <div class="cards">
           <div class="card">
             <h3>Free</h3>
-            <p>$0 / month</p>
-            <p>Read free books only</p>
+            <p>Access selected books</p>
+            <button class="btn-secondary">Choose</button>
           </div>
-          <div class="card highlight">
+
+          <div class="card featured">
             <h3>Subscribed</h3>
-            <p>$9.99 / month</p>
-            <p>Access all books online</p>
+            <p class="price">$12 / month</p>
+            <p>Unlimited access to all books</p>
+            <button class="btn-primary">Choose</button>
           </div>
         </div>
       </section>
     </main>
 
-    <!-- FOOTER -->
-    <footer>
-      <p>
-        <a href="#">Twitter</a> | <a href="#">Instagram</a> |
-        <a href="#">Facebook</a>
-      </p>
-      <p>© 2026 The Book Nook</p>
+    <footer class="footer">
+      <p>© 2026 Book Nook</p>
+      <div class="socials">
+        <a href="#">Instagram</a>
+        <a href="#">Twitter</a>
+      </div>
     </footer>
 
     <!-- MODAL -->
-    <div id="modal" class="modal">
-      <div class="modal-box">
-        <button id="closeModal" class="close">×</button>
-        <h2>Get Started</h2>
-        <form id="ctaForm">
-          <input type="text" id="name" placeholder="Name" required />
-          <input type="email" id="email" placeholder="Email" required />
-          <button type="submit">Submit</button>
+    <div id="modal" class="modal hidden">
+      <div class="modal-content">
+        <button id="closeModal">×</button>
+        <h3>Join Book Nook</h3>
+        <form>
+          <input type="text" placeholder="Name" required />
+          <input type="email" placeholder="Email" required />
+          <button class="btn-primary">Submit</button>
         </form>
       </div>
+    </div>
+
+    <!-- LIGHTBOX -->
+    <div id="lightbox" class="lightbox hidden">
+      <button id="prev">‹</button>
+      <img id="lightboxImg" />
+      <button id="next">›</button>
     </div>
 
     <script src="script.js"></script>
